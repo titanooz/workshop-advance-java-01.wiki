@@ -1,7 +1,7 @@
 Workshop 01 :: circular buffer(https://en.wikipedia.org/wiki/Circular_buffer)
 
 Methods?
- - CircularBuffer 
+ - CircularBuffer(int size) 
  - add
  - delete 
  - getFirstElement
